@@ -11,7 +11,7 @@ lookup helpers, and the content differ.
 ## Architecture
 
 - **Source repo:** `github.com/suominen/php-20260924` (this repo).
-- **Generator:** Hugo ≥ 0.146.0 (standard edition). Run locally; nothing
+- **Generator:** Hugo ≥ 0.158.0 (standard edition). Run locally; nothing
   built in CI.
 - **Source layout:** Hugo project under `site/`. The tracker is a single
   page at `site/content/_index.md`.
@@ -205,7 +205,7 @@ runs need no rasteriser.
 
 ## Known gaps
 
-- [ ] **Favicons.** PaperMod's `head.html` emits five icon `<link>` tags
+- [ ] **Favicons.** PaperMod's `head.html` emits four icon `<link>` tags
       that 404 unless the icon files exist in `site/static/`. The
       sibling trackers have the same open item.
 
